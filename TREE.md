@@ -1,0 +1,95 @@
+# TREE.md
+Generated: 2026-12-27T06:40:15.926Z
+Commit: dd2c2ad
+Refactor trigger: source files > 500 lines flagged OVERSIZE
+
+Top-level roles:
+- src/          production Rust Domain, Application, Infrastructure, WASM root
+- web/          TypeScript Vite presentation shell
+- tests/        integration and edge suites
+- proofs/       Verification Tier 2 placeholder (N/A for this demo)
+- docs/         architecture, glossary, VPAT/ACR, bounded contexts
+- sbom/         SPDX SBOM output
+- scripts/      TREE, SBOM, Pages 404 checker
+
+Tracked files:
+
+- .github/workflows/pages.yml  1946 B  76 lines
+- .github/workflows/verify.yml  529 B  25 lines
+- .gitignore  189 B  18 lines
+- Cargo.lock  4313 B  167 lines
+- Cargo.toml  561 B  28 lines
+- DECISIONS.md  1335 B  38 lines
+- LICENSE  1162 B  24 lines
+- PROJECT_BOUNDARIES.md  10257 B  193 lines
+- README.md  2486 B  44 lines
+- RTM.md  1753 B  28 lines
+- RUNBOOK.md  1099 B  55 lines
+- TREE.md  4164 B  101 lines
+- deny.toml  632 B  37 lines
+- docs/VPAT-ACR.md  4115 B  63 lines
+- docs/architecture.md  1477 B  34 lines
+- docs/bounded-contexts.md  2239 B  41 lines
+- docs/ddd-reviewer.md  871 B  22 lines
+- docs/sbom.spdx.json  41173 B  1385 lines
+- docs/security.md  547 B  24 lines
+- docs/threat-model.md  1051 B  31 lines
+- docs/ubiquitous-language.md  3196 B  45 lines
+- docs/ui-reviewer.md  955 B  23 lines
+- proofs/README.md  197 B  4 lines
+- rust-toolchain.toml  123 B  6 lines
+- sbom/sbom.spdx.json  41173 B  1385 lines
+- scripts/check-pages-404.mjs  2556 B  80 lines
+- scripts/ddd-reviewer.mjs  1920 B  67 lines
+- scripts/generate-sbom.mjs  2333 B  69 lines
+- scripts/generate-tree.mjs  1842 B  62 lines
+- src/application/console.rs  5697 B  171 lines
+- src/application/export.rs  5086 B  162 lines
+- src/application/mod.rs  423 B  10 lines
+- src/application/repositories.rs  737 B  20 lines
+- src/bounds.rs  1569 B  40 lines
+- src/domain/anomaly.rs  10226 B  309 lines
+- src/domain/dispatch.rs  11169 B  362 lines
+- src/domain/glossary.rs  2731 B  61 lines
+- src/domain/ids.rs  2004 B  65 lines
+- src/domain/mod.rs  754 B  19 lines
+- src/domain/sensor.rs  10701 B  347 lines
+- src/error.rs  2796 B  70 lines
+- src/infrastructure/in_memory.rs  1575 B  59 lines
+- src/infrastructure/mod.rs  416 B  9 lines
+- src/infrastructure/simulated_catalog.rs  13570 B  441 lines
+- src/lib.rs  6678 B  211 lines
+- tests/edge/main.rs  19 B  2 lines
+- tests/edge/malformed_ids.rs  954 B  26 lines
+- tests/integration/console_flow.rs  1257 B  35 lines
+- tests/integration/main.rs  18 B  2 lines
+- web/e2e/console.spec.ts  3916 B  94 lines
+- web/index.html  4991 B  114 lines
+- web/package-lock.json  107944 B  3372 lines
+- web/package.json  699 B  24 lines
+- web/playwright.config.ts  608 B  22 lines
+- web/src/chart.ts  3468 B  84 lines
+- web/src/chrome.css  3412 B  185 lines
+- web/src/console.css  6297 B  375 lines
+- web/src/csv.ts  765 B  23 lines
+- web/src/dom.ts  1474 B  55 lines
+- web/src/engine.ts  2399 B  90 lines
+- web/src/fonts/IBMPlexMono-Latin-400.woff2  14812 B  0 lines
+- web/src/fonts/IBMPlexMono-Latin-500.woff2  14988 B  0 lines
+- web/src/fonts/IBMPlexSans-Latin-400.woff2  22588 B  0 lines
+- web/src/fonts/IBMPlexSans-Latin-500.woff2  24184 B  0 lines
+- web/src/fonts/IBMPlexSans-Latin-600.woff2  24252 B  0 lines
+- web/src/fonts/OFL.txt  4456 B  94 lines
+- web/src/main.ts  5757 B  181 lines
+- web/src/styles.css  73 B  4 lines
+- web/src/theme.ts  1973 B  49 lines
+- web/src/tokens.css  5047 B  261 lines
+- web/src/types.ts  2032 B  83 lines
+- web/src/views.ts  14038 B  353 lines
+- web/src/vite-env.d.ts  771 B  24 lines
+- web/tests/csv.test.ts  564 B  20 lines
+- web/tests/labels.test.ts  1018 B  42 lines
+- web/tests/theme.test.ts  730 B  19 lines
+- web/tsconfig.json  599 B  23 lines
+- web/vite.config.ts  400 B  23 lines
+- web/vitest.config.ts  159 B  9 lines

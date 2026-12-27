@@ -1,0 +1,23 @@
+{
+  "name": "infrastructure-capability-demos",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Thin TypeScript presentation shell for Mycelium Research Lab LLC infrastructure capability demos.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "build:wasm": "wasm-pack build .. --target web --out-dir pkg --release"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "jsdom": "^25.0.1",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.6",
+    "vitest": "^2.1.8"
+  }
+}

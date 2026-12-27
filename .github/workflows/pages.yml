@@ -1,0 +1,75 @@
+name: GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: 1.83.0
+          targets: wasm32-unknown-unknown
+          components: clippy, rustfmt
+      - uses: jetli/wasm-pack-action@v0.4.0
+        with:
+          version: v0.13.1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - name: Rust tests and clippy
+        run: |
+          cargo test
+          cargo clippy --all-targets -- -D warnings
+          cargo fmt --check
+      - name: Build WASM core
+        run: wasm-pack build --target web --out-dir web/pkg --release
+      - name: Install web packages
+        working-directory: web
+        run: npm ci
+      - name: Typecheck and unit tests
+        working-directory: web
+        run: |
+          npm run typecheck
+          npm test
+      - name: Production build
+        working-directory: web
+        env:
+          PAGES_BASE: /Infrastructure-Capability-Demos/
+        run: npm run build
+      - name: Verify Pages output
+        run: node scripts/check-pages-404.mjs
+      - name: Generate SBOM and TREE
+        run: |
+          node scripts/generate-sbom.mjs
+          node scripts/generate-tree.mjs
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
