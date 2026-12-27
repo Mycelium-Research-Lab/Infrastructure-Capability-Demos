@@ -1,0 +1,1385 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "Infrastructure-Capability-Demos",
+  "documentNamespace": "https://github.com/Mycelium-Research-Lab/Infrastructure-Capability-Demos#sbom",
+  "creationInfo": {
+    "created": "2026-12-27T06:39:07.461Z",
+    "creators": [
+      "Tool: scripts/generate-sbom.mjs",
+      "Organization: Mycelium Research Lab LLC"
+    ]
+  },
+  "packages": [
+    {
+      "name": "bumpalo",
+      "versionInfo": "3.16.0",
+      "downloadLocation": "https://crates.io/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "cfg-if",
+      "versionInfo": "1.0.0",
+      "downloadLocation": "https://crates.io/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "infrastructure_core",
+      "versionInfo": "0.1.0",
+      "downloadLocation": "https://crates.io/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "itoa",
+      "versionInfo": "1.0.11",
+      "downloadLocation": "https://crates.io/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "memchr",
+      "versionInfo": "2.8.4",
+      "downloadLocation": "https://crates.io/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "once_cell",
+      "versionInfo": "1.21.4",
+      "downloadLocation": "https://crates.io/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "proc-macro2",
+      "versionInfo": "1.0.89",
+      "downloadLocation": "https://crates.io/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "quote",
+      "versionInfo": "1.0.37",
+      "downloadLocation": "https://crates.io/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "rustversion",
+      "versionInfo": "1.0.23",
+      "downloadLocation": "https://crates.io/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "ryu",
+      "versionInfo": "1.0.18",
+      "downloadLocation": "https://crates.io/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "serde",
+      "versionInfo": "1.0.214",
+      "downloadLocation": "https://crates.io/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "serde_derive",
+      "versionInfo": "1.0.214",
+      "downloadLocation": "https://crates.io/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "serde_json",
+      "versionInfo": "1.0.132",
+      "downloadLocation": "https://crates.io/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "syn",
+      "versionInfo": "2.0.85",
+      "downloadLocation": "https://crates.io/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "unicode-ident",
+      "versionInfo": "1.0.13",
+      "downloadLocation": "https://crates.io/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "wasm-bindgen",
+      "versionInfo": "0.2.127",
+      "downloadLocation": "https://crates.io/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "wasm-bindgen-macro",
+      "versionInfo": "0.2.127",
+      "downloadLocation": "https://crates.io/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "wasm-bindgen-macro-support",
+      "versionInfo": "0.2.127",
+      "downloadLocation": "https://crates.io/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "wasm-bindgen-shared",
+      "versionInfo": "0.2.127",
+      "downloadLocation": "https://crates.io/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@asamuzakjp/css-color",
+      "versionInfo": "3.2.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@csstools/color-helpers",
+      "versionInfo": "5.1.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@csstools/css-calc",
+      "versionInfo": "2.1.4",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@csstools/css-color-parser",
+      "versionInfo": "3.1.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@csstools/css-parser-algorithms",
+      "versionInfo": "3.0.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@csstools/css-tokenizer",
+      "versionInfo": "3.0.4",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@esbuild/aix-ppc64",
+      "versionInfo": "0.25.12",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@esbuild/android-arm",
+      "versionInfo": "0.25.12",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@esbuild/android-arm64",
+      "versionInfo": "0.25.12",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@esbuild/android-x64",
+      "versionInfo": "0.25.12",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@esbuild/darwin-arm64",
+      "versionInfo": "0.25.12",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@esbuild/darwin-x64",
+      "versionInfo": "0.25.12",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@esbuild/freebsd-arm64",
+      "versionInfo": "0.25.12",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@esbuild/freebsd-x64",
+      "versionInfo": "0.25.12",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@esbuild/linux-arm",
+      "versionInfo": "0.25.12",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@esbuild/linux-arm64",
+      "versionInfo": "0.25.12",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@esbuild/linux-ia32",
+      "versionInfo": "0.25.12",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@esbuild/linux-loong64",
+      "versionInfo": "0.25.12",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@esbuild/linux-mips64el",
+      "versionInfo": "0.25.12",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@esbuild/linux-ppc64",
+      "versionInfo": "0.25.12",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@esbuild/linux-riscv64",
+      "versionInfo": "0.25.12",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@esbuild/linux-s390x",
+      "versionInfo": "0.25.12",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@esbuild/linux-x64",
+      "versionInfo": "0.25.12",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@esbuild/netbsd-arm64",
+      "versionInfo": "0.25.12",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@esbuild/netbsd-x64",
+      "versionInfo": "0.25.12",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@esbuild/openbsd-arm64",
+      "versionInfo": "0.25.12",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@esbuild/openbsd-x64",
+      "versionInfo": "0.25.12",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@esbuild/openharmony-arm64",
+      "versionInfo": "0.25.12",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@esbuild/sunos-x64",
+      "versionInfo": "0.25.12",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@esbuild/win32-arm64",
+      "versionInfo": "0.25.12",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@esbuild/win32-ia32",
+      "versionInfo": "0.25.12",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@esbuild/win32-x64",
+      "versionInfo": "0.25.12",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@jridgewell/sourcemap-codec",
+      "versionInfo": "1.6.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@playwright/test",
+      "versionInfo": "1.66.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@rollup/rollup-android-arm-eabi",
+      "versionInfo": "4.71.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@rollup/rollup-android-arm64",
+      "versionInfo": "4.71.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@rollup/rollup-android-x64",
+      "versionInfo": "4.71.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@rollup/rollup-darwin-arm64",
+      "versionInfo": "4.71.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@rollup/rollup-darwin-x64",
+      "versionInfo": "4.71.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@rollup/rollup-freebsd-arm64",
+      "versionInfo": "4.71.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@rollup/rollup-freebsd-x64",
+      "versionInfo": "4.71.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@rollup/rollup-linux-arm-gnueabihf",
+      "versionInfo": "4.71.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@rollup/rollup-linux-arm-musleabihf",
+      "versionInfo": "4.71.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@rollup/rollup-linux-arm64-gnu",
+      "versionInfo": "4.71.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@rollup/rollup-linux-arm64-musl",
+      "versionInfo": "4.71.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@rollup/rollup-linux-loong64-gnu",
+      "versionInfo": "4.71.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@rollup/rollup-linux-loong64-musl",
+      "versionInfo": "4.71.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@rollup/rollup-linux-ppc64-gnu",
+      "versionInfo": "4.71.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@rollup/rollup-linux-ppc64-musl",
+      "versionInfo": "4.71.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@rollup/rollup-linux-riscv64-gnu",
+      "versionInfo": "4.71.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@rollup/rollup-linux-riscv64-musl",
+      "versionInfo": "4.71.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@rollup/rollup-linux-s390x-gnu",
+      "versionInfo": "4.71.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@rollup/rollup-linux-x64-gnu",
+      "versionInfo": "4.71.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@rollup/rollup-linux-x64-musl",
+      "versionInfo": "4.71.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@rollup/rollup-openbsd-x64",
+      "versionInfo": "4.71.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@rollup/rollup-openharmony-arm64",
+      "versionInfo": "4.71.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@rollup/rollup-win32-arm64-msvc",
+      "versionInfo": "4.71.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@rollup/rollup-win32-ia32-msvc",
+      "versionInfo": "4.71.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@rollup/rollup-win32-x64-gnu",
+      "versionInfo": "4.71.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@rollup/rollup-win32-x64-msvc",
+      "versionInfo": "4.71.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@types/estree",
+      "versionInfo": "1.0.11",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@vitest/expect",
+      "versionInfo": "2.1.9",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@vitest/pretty-format",
+      "versionInfo": "2.1.9",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@vitest/runner",
+      "versionInfo": "2.1.9",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@vitest/snapshot",
+      "versionInfo": "2.1.9",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@vitest/spy",
+      "versionInfo": "2.1.9",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "@vitest/utils",
+      "versionInfo": "2.1.9",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "agent-base",
+      "versionInfo": "7.1.4",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "assertion-error",
+      "versionInfo": "2.0.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "asynckit",
+      "versionInfo": "0.4.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "cac",
+      "versionInfo": "6.7.14",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "call-bind-apply-helpers",
+      "versionInfo": "1.0.2",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "chai",
+      "versionInfo": "5.3.3",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "check-error",
+      "versionInfo": "2.1.3",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "combined-stream",
+      "versionInfo": "1.0.8",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "cssstyle",
+      "versionInfo": "4.6.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "cssstyle/node_modules/rrweb-cssom",
+      "versionInfo": "0.8.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "data-urls",
+      "versionInfo": "5.0.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "debug",
+      "versionInfo": "4.4.3",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "decimal.js",
+      "versionInfo": "10.6.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "deep-eql",
+      "versionInfo": "5.0.2",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "delayed-stream",
+      "versionInfo": "1.0.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "dunder-proto",
+      "versionInfo": "1.0.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "entities",
+      "versionInfo": "6.0.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "es-define-property",
+      "versionInfo": "1.0.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "es-errors",
+      "versionInfo": "1.3.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "es-module-lexer",
+      "versionInfo": "1.7.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "es-object-atoms",
+      "versionInfo": "1.1.2",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "es-set-tostringtag",
+      "versionInfo": "2.1.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "esbuild",
+      "versionInfo": "0.25.12",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "estree-walker",
+      "versionInfo": "3.0.3",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "expect-type",
+      "versionInfo": "1.4.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "fdir",
+      "versionInfo": "6.5.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "form-data",
+      "versionInfo": "4.0.7",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "fsevents",
+      "versionInfo": "2.3.3",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "function-bind",
+      "versionInfo": "1.1.2",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "get-intrinsic",
+      "versionInfo": "1.3.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "get-proto",
+      "versionInfo": "1.0.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "gopd",
+      "versionInfo": "1.2.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "has-symbols",
+      "versionInfo": "1.1.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "has-tostringtag",
+      "versionInfo": "1.0.2",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "hasown",
+      "versionInfo": "2.0.4",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "html-encoding-sniffer",
+      "versionInfo": "4.0.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "http-proxy-agent",
+      "versionInfo": "7.0.2",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "https-proxy-agent",
+      "versionInfo": "7.0.6",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "iconv-lite",
+      "versionInfo": "0.6.3",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "is-potential-custom-element-name",
+      "versionInfo": "1.0.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "jsdom",
+      "versionInfo": "25.0.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "loupe",
+      "versionInfo": "3.2.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "lru-cache",
+      "versionInfo": "10.4.3",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "magic-string",
+      "versionInfo": "0.30.21",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "math-intrinsics",
+      "versionInfo": "1.1.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "mime-db",
+      "versionInfo": "1.52.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "mime-types",
+      "versionInfo": "2.1.35",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "ms",
+      "versionInfo": "2.1.3",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "nanoid",
+      "versionInfo": "3.3.20",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "nwsapi",
+      "versionInfo": "2.2.28",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "parse5",
+      "versionInfo": "7.3.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "pathe",
+      "versionInfo": "1.1.2",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "pathval",
+      "versionInfo": "2.0.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "picocolors",
+      "versionInfo": "1.1.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "picomatch",
+      "versionInfo": "4.0.7",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "playwright",
+      "versionInfo": "1.66.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "playwright-core",
+      "versionInfo": "1.66.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "postcss",
+      "versionInfo": "8.5.35",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "punycode",
+      "versionInfo": "2.3.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "rollup",
+      "versionInfo": "4.71.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "rrweb-cssom",
+      "versionInfo": "0.7.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "safer-buffer",
+      "versionInfo": "2.1.2",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "saxes",
+      "versionInfo": "6.0.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "siginfo",
+      "versionInfo": "2.0.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "source-map-js",
+      "versionInfo": "1.3.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "stackback",
+      "versionInfo": "0.0.2",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "std-env",
+      "versionInfo": "3.10.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "symbol-tree",
+      "versionInfo": "3.2.4",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "tinybench",
+      "versionInfo": "2.9.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "tinyexec",
+      "versionInfo": "0.3.2",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "tinyglobby",
+      "versionInfo": "0.2.17",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "tinypool",
+      "versionInfo": "1.1.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "tinyrainbow",
+      "versionInfo": "1.2.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "tinyspy",
+      "versionInfo": "3.0.2",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "tldts",
+      "versionInfo": "6.1.86",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "tldts-core",
+      "versionInfo": "6.1.86",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "tough-cookie",
+      "versionInfo": "5.1.2",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "tr46",
+      "versionInfo": "5.1.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "typescript",
+      "versionInfo": "5.9.3",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vite",
+      "versionInfo": "6.4.6",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vite-node",
+      "versionInfo": "2.1.9",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vite-node/node_modules/@esbuild/aix-ppc64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vite-node/node_modules/@esbuild/android-arm",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vite-node/node_modules/@esbuild/android-arm64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vite-node/node_modules/@esbuild/android-x64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vite-node/node_modules/@esbuild/darwin-arm64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vite-node/node_modules/@esbuild/darwin-x64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vite-node/node_modules/@esbuild/freebsd-arm64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vite-node/node_modules/@esbuild/freebsd-x64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vite-node/node_modules/@esbuild/linux-arm",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vite-node/node_modules/@esbuild/linux-arm64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vite-node/node_modules/@esbuild/linux-ia32",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vite-node/node_modules/@esbuild/linux-loong64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vite-node/node_modules/@esbuild/linux-mips64el",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vite-node/node_modules/@esbuild/linux-ppc64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vite-node/node_modules/@esbuild/linux-riscv64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vite-node/node_modules/@esbuild/linux-s390x",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vite-node/node_modules/@esbuild/linux-x64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vite-node/node_modules/@esbuild/netbsd-x64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vite-node/node_modules/@esbuild/openbsd-x64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vite-node/node_modules/@esbuild/sunos-x64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vite-node/node_modules/@esbuild/win32-arm64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vite-node/node_modules/@esbuild/win32-ia32",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vite-node/node_modules/@esbuild/win32-x64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vite-node/node_modules/esbuild",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vite-node/node_modules/vite",
+      "versionInfo": "5.4.21",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vitest",
+      "versionInfo": "2.1.9",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vitest/node_modules/@esbuild/aix-ppc64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vitest/node_modules/@esbuild/android-arm",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vitest/node_modules/@esbuild/android-arm64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vitest/node_modules/@esbuild/android-x64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vitest/node_modules/@esbuild/darwin-arm64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vitest/node_modules/@esbuild/darwin-x64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vitest/node_modules/@esbuild/freebsd-arm64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vitest/node_modules/@esbuild/freebsd-x64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vitest/node_modules/@esbuild/linux-arm",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vitest/node_modules/@esbuild/linux-arm64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vitest/node_modules/@esbuild/linux-ia32",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vitest/node_modules/@esbuild/linux-loong64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vitest/node_modules/@esbuild/linux-mips64el",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vitest/node_modules/@esbuild/linux-ppc64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vitest/node_modules/@esbuild/linux-riscv64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vitest/node_modules/@esbuild/linux-s390x",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vitest/node_modules/@esbuild/linux-x64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vitest/node_modules/@esbuild/netbsd-x64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vitest/node_modules/@esbuild/openbsd-x64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vitest/node_modules/@esbuild/sunos-x64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vitest/node_modules/@esbuild/win32-arm64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vitest/node_modules/@esbuild/win32-ia32",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vitest/node_modules/@esbuild/win32-x64",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vitest/node_modules/@vitest/mocker",
+      "versionInfo": "2.1.9",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vitest/node_modules/esbuild",
+      "versionInfo": "0.21.5",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "vitest/node_modules/vite",
+      "versionInfo": "5.4.21",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "w3c-xmlserializer",
+      "versionInfo": "5.0.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "webidl-conversions",
+      "versionInfo": "7.0.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "whatwg-encoding",
+      "versionInfo": "3.1.1",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "whatwg-mimetype",
+      "versionInfo": "4.0.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "whatwg-url",
+      "versionInfo": "14.2.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "why-is-node-running",
+      "versionInfo": "2.3.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "ws",
+      "versionInfo": "8.23.4",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "xml-name-validator",
+      "versionInfo": "5.0.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    },
+    {
+      "name": "xmlchars",
+      "versionInfo": "2.2.0",
+      "downloadLocation": "https://registry.npmjs.org/",
+      "licenseDeclared": "NOASSERTION"
+    }
+  ],
+  "comment": "Capability demo. Lightweight SPDX generated at milestone. Not a substitute for cargo-cyclonedx in a production contract."
+}

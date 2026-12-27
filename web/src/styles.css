@@ -1,0 +1,9 @@
+/* Purpose:         CSS entry. Splits tokens, chrome, and console so no sheet exceeds 500 lines.
+   Requirement IDs: REQ-UI-002
+   Invariants:      No runtime font or style CDN.
+   Failure Modes:   A missing import is a Pages 404, caught by scripts/check-pages-404.mjs.
+   Bounded Context: Presentation */
+
+@import './tokens.css';
+@import './chrome.css';
+@import './console.css';

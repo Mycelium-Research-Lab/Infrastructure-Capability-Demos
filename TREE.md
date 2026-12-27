@@ -1,0 +1,100 @@
+# TREE.md
+Generated: 2026-12-27T06:43:04.061Z
+Commit: 1736eb3
+Refactor trigger: source files > 500 lines flagged OVERSIZE
+
+Top-level roles:
+- src/          production Rust Domain, Application, Infrastructure, WASM root
+- web/          TypeScript Vite presentation shell
+- tests/        integration and edge suites
+- proofs/       Verification Tier 2 placeholder (N/A for this demo)
+- docs/         architecture, glossary, VPAT/ACR, bounded contexts
+- sbom/         SPDX SBOM output
+- scripts/      TREE, SBOM, Pages 404 checker
+
+Tracked files:
+
+- .github/workflows/pages.yml  2052 B  79 lines
+- .github/workflows/verify.yml  697 B  30 lines
+- .gitignore  189 B  18 lines
+- Cargo.lock  4313 B  167 lines
+- Cargo.toml  561 B  28 lines
+- DECISIONS.md  2212 B  54 lines
+- LICENSE  1162 B  24 lines
+- PROJECT_BOUNDARIES.md  10316 B  193 lines
+- README.md  2486 B  44 lines
+- RTM.md  1753 B  28 lines
+- RUNBOOK.md  1341 B  74 lines
+- TREE.md  4040 B  101 lines
+- demos/README.md  412 B  8 lines
+- deny.toml  507 B  30 lines
+- docs/VPAT-ACR.md  4115 B  63 lines
+- docs/architecture.md  1477 B  34 lines
+- docs/bounded-contexts.md  2239 B  41 lines
+- docs/ddd-reviewer.md  3139 B  65 lines
+- docs/sbom.spdx.json  41173 B  1385 lines
+- docs/security.md  547 B  24 lines
+- docs/threat-model.md  1051 B  31 lines
+- docs/ubiquitous-language.md  3196 B  45 lines
+- docs/ui-reviewer.md  3164 B  70 lines
+- proofs/README.md  225 B  4 lines
+- rust-toolchain.toml  123 B  6 lines
+- sbom/sbom.spdx.json  41173 B  1385 lines
+- scripts/check-pages-404.mjs  2556 B  80 lines
+- scripts/ddd-reviewer.mjs  2333 B  77 lines
+- scripts/generate-sbom.mjs  2333 B  69 lines
+- scripts/generate-tree.mjs  2436 B  85 lines
+- src/application/console.rs  5889 B  172 lines
+- src/application/export.rs  5086 B  162 lines
+- src/application/mod.rs  381 B  9 lines
+- src/bounds.rs  1569 B  40 lines
+- src/domain/anomaly.rs  10226 B  309 lines
+- src/domain/dispatch.rs  11225 B  366 lines
+- src/domain/glossary.rs  2731 B  61 lines
+- src/domain/ids.rs  2511 B  77 lines
+- src/domain/mod.rs  776 B  20 lines
+- src/domain/repositories.rs  884 B  22 lines
+- src/domain/sensor.rs  10701 B  347 lines
+- src/error.rs  2796 B  70 lines
+- src/infrastructure/in_memory.rs  1554 B  59 lines
+- src/infrastructure/mod.rs  416 B  9 lines
+- src/infrastructure/simulated_catalog.rs  13526 B  441 lines
+- src/lib.rs  6730 B  212 lines
+- tests/edge/main.rs  19 B  2 lines
+- tests/edge/malformed_ids.rs  954 B  26 lines
+- tests/integration/console_flow.rs  1257 B  35 lines
+- tests/integration/main.rs  18 B  2 lines
+- tests/unit/anomaly_rules.rs  1263 B  43 lines
+- tests/unit/dispatch_queue.rs  1153 B  31 lines
+- tests/unit/main.rs  62 B  4 lines
+- tests/unit/sensor_invariants.rs  799 B  28 lines
+- web/e2e/console.spec.ts  3916 B  94 lines
+- web/index.html  4991 B  114 lines
+- web/package-lock.json  107944 B  3372 lines
+- web/package.json  699 B  24 lines
+- web/playwright.config.ts  608 B  22 lines
+- web/src/chart.ts  3810 B  90 lines
+- web/src/chrome.css  3773 B  190 lines
+- web/src/console.css  6664 B  381 lines
+- web/src/csv.ts  1104 B  29 lines
+- web/src/dom.ts  1817 B  61 lines
+- web/src/engine.ts  2718 B  96 lines
+- web/src/fonts/IBMPlexMono-Latin-400.woff2  14812 B  0 lines
+- web/src/fonts/IBMPlexMono-Latin-500.woff2  14988 B  0 lines
+- web/src/fonts/IBMPlexSans-Latin-400.woff2  22588 B  0 lines
+- web/src/fonts/IBMPlexSans-Latin-500.woff2  24184 B  0 lines
+- web/src/fonts/IBMPlexSans-Latin-600.woff2  24252 B  0 lines
+- web/src/fonts/OFL.txt  4456 B  94 lines
+- web/src/main.ts  6093 B  187 lines
+- web/src/styles.css  380 B  10 lines
+- web/src/theme.ts  2282 B  55 lines
+- web/src/tokens.css  5386 B  267 lines
+- web/src/types.ts  2380 B  89 lines
+- web/src/views.ts  14421 B  359 lines
+- web/src/vite-env.d.ts  1101 B  30 lines
+- web/tests/csv.test.ts  564 B  20 lines
+- web/tests/labels.test.ts  1018 B  42 lines
+- web/tests/theme.test.ts  730 B  19 lines
+- web/tsconfig.json  599 B  23 lines
+- web/vite.config.ts  400 B  23 lines
+- web/vitest.config.ts  159 B  9 lines

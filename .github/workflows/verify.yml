@@ -1,0 +1,29 @@
+name: Verify
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: 1.83.0
+          targets: wasm32-unknown-unknown
+          components: clippy, rustfmt
+      - name: Rust gates
+        run: |
+          cargo test
+          cargo clippy --all-targets -- -D warnings
+          cargo fmt --check
+      - uses: EmbarkStudios/cargo-deny-action@v2
+        with:
+          command: check
+      - name: DDD Reviewer
+        run: node scripts/ddd-reviewer.mjs
+      - name: TREE.md check
+        run: node scripts/generate-tree.mjs --check
