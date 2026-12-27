@@ -38,11 +38,6 @@ jobs:
           cargo test
           cargo clippy --all-targets -- -D warnings
           cargo fmt --check
-      - uses: EmbarkStudios/cargo-deny-action@v2
-        with:
-          command: check
-      - name: TREE.md check
-        run: node scripts/generate-tree.mjs --check
       - name: Build WASM core
         run: wasm-pack build --target web --out-dir web/pkg --release
       - name: Install web packages

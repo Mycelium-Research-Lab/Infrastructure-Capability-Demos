@@ -23,6 +23,7 @@ jobs:
       - uses: EmbarkStudios/cargo-deny-action@v2
         with:
           command: check
+          rust-version: stable
       - name: DDD Reviewer
         run: node scripts/ddd-reviewer.mjs
       - name: TREE.md check
