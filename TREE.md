@@ -1,6 +1,6 @@
 # TREE.md
-Generated: 2026-12-27T06:43:04.061Z
-Commit: 1736eb3
+Generated: 2026-12-27T06:51:39.093Z
+Commit: 5b2b503
 Refactor trigger: source files > 500 lines flagged OVERSIZE
 
 Top-level roles:
@@ -14,25 +14,31 @@ Top-level roles:
 
 Tracked files:
 
-- .github/workflows/pages.yml  2052 B  79 lines
-- .github/workflows/verify.yml  697 B  30 lines
+- .github/workflows/pages.yml  1884 B  74 lines
+- .github/workflows/verify.yml  728 B  31 lines
 - .gitignore  189 B  18 lines
 - Cargo.lock  4313 B  167 lines
 - Cargo.toml  561 B  28 lines
 - DECISIONS.md  2212 B  54 lines
 - LICENSE  1162 B  24 lines
 - PROJECT_BOUNDARIES.md  10316 B  193 lines
-- README.md  2486 B  44 lines
+- README.md  9879 B  163 lines
 - RTM.md  1753 B  28 lines
 - RUNBOOK.md  1341 B  74 lines
-- TREE.md  4040 B  101 lines
+- TREE.md  4041 B  101 lines
 - demos/README.md  412 B  8 lines
-- deny.toml  507 B  30 lines
+- deny.toml  516 B  32 lines
 - docs/VPAT-ACR.md  4115 B  63 lines
 - docs/architecture.md  1477 B  34 lines
 - docs/bounded-contexts.md  2239 B  41 lines
 - docs/ddd-reviewer.md  3139 B  65 lines
 - docs/sbom.spdx.json  41173 B  1385 lines
+- docs/screenshots/anomalies-daylight.png  108342 B  333 lines
+- docs/screenshots/dispatch-daylight.png  97042 B  272 lines
+- docs/screenshots/export-daylight.png  81576 B  219 lines
+- docs/screenshots/hub-command-dark.png  75699 B  221 lines
+- docs/screenshots/hub-daylight.png  75009 B  170 lines
+- docs/screenshots/sensors-daylight.png  117801 B  368 lines
 - docs/security.md  547 B  24 lines
 - docs/threat-model.md  1051 B  31 lines
 - docs/ubiquitous-language.md  3196 B  45 lines
