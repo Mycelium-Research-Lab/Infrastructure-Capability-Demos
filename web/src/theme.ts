@@ -1,3 +1,9 @@
+// Purpose:         Daylight Technical / Command Dark toggle persisted in localStorage.
+// Requirement IDs: REQ-UI-001
+// Invariants:      Key is mycelium-b3a-theme. Default is daylight. No paint flash.
+// Failure Modes:   Storage exceptions fall back to Daylight Technical.
+// Bounded Context: Presentation
+
 export const THEME_STORAGE_KEY = 'mycelium-b3a-theme';
 
 export type MyceliumTheme = 'daylight' | 'command-dark';

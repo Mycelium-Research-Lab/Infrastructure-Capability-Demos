@@ -164,7 +164,7 @@ Rules:
 
 - Section 508 / WCAG 2.1 AA demo bar; lightweight VPAT/ACR at Phase 6. Not a certified third-party 508 audit
 - Logging: in-memory Audit Trail of domain events only. No PII
-- SAST: `cargo clippy -D warnings` and TypeScript `strict`
+- SAST: `cargo clippy -D warnings`, TypeScript `strict`, and `cargo deny check` (advisories, licenses, bans, sources)
 
 ## 4. Explicitly Out of Scope and Change Control
 

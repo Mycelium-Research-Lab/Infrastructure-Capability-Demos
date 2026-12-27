@@ -52,3 +52,22 @@ node scripts/generate-tree.mjs
 ## Air-gap note
 
 After `npm ci` and `cargo fetch`, the built `site/` directory is the offline snapshot. The running console makes no further network calls.
+
+Vendor the Rust crate graph (checksums in `Cargo.lock`):
+
+```bash
+mkdir -p vendor
+cargo vendor --locked vendor
+```
+
+Offline Rust test after vendor:
+
+```bash
+cargo test --offline --frozen
+```
+
+Supply-chain gate:
+
+```bash
+cargo deny check
+```

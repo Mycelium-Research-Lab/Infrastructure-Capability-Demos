@@ -19,6 +19,18 @@ macro_rules! typed_id {
                 Ok(Self(raw.to_owned()))
             }
 
+            /// Bundled catalog tokens only. Operator input must use `parse`.
+            /// Panic here is a Mycelium programming error, not an operator failure.
+            pub fn from_static(raw: &'static str) -> Self {
+                match Self::parse(raw) {
+                    Ok(id) => id,
+                    Err(_) => panic!(
+                        "Mycelium programming error: static {} {raw} failed parse",
+                        $label
+                    ),
+                }
+            }
+
             pub fn as_str(&self) -> &str {
                 &self.0
             }

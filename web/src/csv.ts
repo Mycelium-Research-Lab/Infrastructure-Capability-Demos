@@ -1,3 +1,9 @@
+// Purpose:         Client-side formula-injection sanitization for Field Inspection Export.
+// Requirement IDs: REQ-EXP-001
+// Invariants:      Cells that begin with = + - @ are prefixed. Headers match the glossary.
+// Failure Modes:   Never executes spreadsheet formulas from Work Order text.
+// Bounded Context: Field Inspection Export
+
 /** Client-side formula-injection sanitization for Field Inspection Export. Mirrors the Rust read model. */
 
 export function csvCell(raw: string): string {

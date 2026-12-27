@@ -2,6 +2,7 @@
 // Requirement IDs: REQ-CORE-001, REQ-CORE-002
 // Invariants:      Domain and Application have zero wasm-bindgen types. This module only serializes JSON.
 // Failure Modes:   DomainError maps to a JSON error object with reference_id; never a panic on operator input.
+// Bounded Context: Presentation (composition root)
 #![forbid(unsafe_code)]
 #![deny(warnings)]
 

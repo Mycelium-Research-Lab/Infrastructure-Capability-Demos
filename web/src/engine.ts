@@ -1,3 +1,9 @@
+// Purpose:         Thin WASM client. Presentation talks only to ConsoleEngine JSON methods.
+// Requirement IDs: REQ-CORE-002, REQ-PAGE-001
+// Invariants:      No fetch after init. Domain rules stay in WASM.
+// Failure Modes:   Parse errors surface as operator banners with REF-* IDs.
+// Bounded Context: Presentation
+
 import init, {
   ConsoleEngine,
   list_scenarios_json,

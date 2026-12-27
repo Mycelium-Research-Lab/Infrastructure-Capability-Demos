@@ -59,6 +59,16 @@ if (/yeshuwa/i.test(shipped)) {
   failed += 1;
 }
 
+const domainRepos = load('src/domain/repositories.rs');
+if (!domainRepos.includes('trait SensorRepository') || !domainRepos.includes('trait DispatchRepository')) {
+  console.error('FAIL repository interfaces must live in Domain');
+  failed += 1;
+}
+if (load('src/application/mod.rs').includes('pub mod repositories')) {
+  console.error('FAIL repository interfaces must not live in Application');
+  failed += 1;
+}
+
 if (failed > 0) {
   console.error(`DDD Reviewer FAIL (${failed})`);
   process.exit(1);

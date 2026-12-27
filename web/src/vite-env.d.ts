@@ -1,3 +1,9 @@
+// Purpose:         Type declarations for the wasm-pack JS glue loaded by the presentation shell.
+// Requirement IDs: REQ-CORE-002
+// Invariants:      Method names match src/lib.rs wasm_bindgen exports.
+// Failure Modes:   A signature drift is a TypeScript compile error, not a runtime surprise.
+// Bounded Context: Presentation
+
 /// <reference types="vite/client" />
 
 declare module '../pkg/infrastructure_core.js' {

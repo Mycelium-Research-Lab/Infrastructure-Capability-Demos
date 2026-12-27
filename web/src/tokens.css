@@ -1,3 +1,9 @@
+/* Purpose:         B3-A tokens, IBM Plex faces, and Daylight Technical / Command Dark pairs.
+   Requirement IDs: REQ-UI-001, REQ-UI-002, REQ-DSP-002
+   Invariants:      Zero purple. Emerald is Healthy only. Tier 1 is crimson.
+   Failure Modes:   A token rename that breaks contrast fails UI Reviewer.
+   Bounded Context: Presentation */
+
 /* Mycelium B3-A Tactical Graphic Realism. IBM Plex Sans + IBM Plex Mono (SIL OFL). Zero purple. */
 
 @font-face {

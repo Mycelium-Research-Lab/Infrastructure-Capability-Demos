@@ -165,8 +165,10 @@ impl DispatchQueue {
         if self.work_orders.len() >= MAX_WORK_ORDERS {
             return Err(DomainError::CapacityExceeded("WorkOrder"));
         }
-        let corr = CorrelationId::parse(&format!("WO-{}", order.id().as_str()))
-            .unwrap_or_else(|_| CorrelationId::parse("WO-OPEN").expect("fallback"));
+        let corr = match CorrelationId::parse(&format!("WO-{}", order.id().as_str())) {
+            Ok(id) => id,
+            Err(_) => CorrelationId::parse(order.id().as_str())?,
+        };
         self.record(DomainEvent {
             kind: DomainEventKind::WorkOrderOpened,
             occurred_at_unix: order.opened_at_unix(),
@@ -227,8 +229,10 @@ impl DispatchQueue {
             return Err(DomainError::WorkOrderAlreadyAssigned);
         }
         self.work_orders[idx].assigned_crew_id = Some(crew_id.clone());
-        let corr = CorrelationId::parse(&format!("ASG-{}", work_order_id.as_str()))
-            .unwrap_or_else(|_| CorrelationId::parse("ASG-OK").expect("fallback"));
+        let corr = match CorrelationId::parse(&format!("ASG-{}", work_order_id.as_str())) {
+            Ok(id) => id,
+            Err(_) => CorrelationId::parse(work_order_id.as_str())?,
+        };
         let assigned = CrewAssigned {
             work_order_id: work_order_id.clone(),
             crew_id: crew_id.clone(),

@@ -1,3 +1,9 @@
+// Purpose:         Escape, UTC formatting, and SensorHealth / Urgency CSS class mapping.
+// Requirement IDs: REQ-A11Y-001, REQ-DSP-002
+// Invariants:      Color classes always pair with glossary text. Timestamps show Z (UTC).
+// Failure Modes:   Unknown health or urgency falls back to a labeled slate pill.
+// Bounded Context: Presentation
+
 export function esc(value: string): string {
   return value.replace(/[&<>"']/g, (ch) => {
     switch (ch) {

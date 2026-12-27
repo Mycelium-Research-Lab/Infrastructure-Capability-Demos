@@ -1,11 +1,11 @@
-// Purpose:         In-memory implementations of repository interfaces defined in Application.
+// Purpose:         In-memory implementations of Domain repository interfaces.
 // Requirement IDs: REQ-CORE-001
 // Invariants:      One Scenario catalog is loaded at a time. No persistence beyond process memory.
 // Failure Modes:   CapacityExceeded if the catalog tries to exceed NASA bounds.
 // Bounded Context: Sensor Telemetry
 
-use crate::application::repositories::{DispatchRepository, SensorRepository};
 use crate::domain::dispatch::DispatchQueue;
+use crate::domain::repositories::{DispatchRepository, SensorRepository};
 use crate::domain::sensor::Sensor;
 use crate::error::DomainError;
 

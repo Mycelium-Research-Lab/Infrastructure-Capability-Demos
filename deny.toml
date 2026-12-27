@@ -1,12 +1,6 @@
-[graph]
-all-features = false
-no-default-features = false
-
 [advisories]
-vulnerability = "deny"
-unmaintained = "warn"
+version = 2
 yanked = "deny"
-notice = "warn"
 
 [licenses]
 unlicensed = "deny"
@@ -22,7 +16,6 @@ allow = [
     "Zlib",
     "OFL-1.1",
 ]
-copyleft = "deny"
 confidence-threshold = 0.8
 
 [bans]

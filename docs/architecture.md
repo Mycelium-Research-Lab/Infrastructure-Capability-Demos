@@ -8,8 +8,8 @@ Offline-first mission-control console. Rust Domain compiled to WebAssembly. Thin
 
 | Component | Role |
 | --- | --- |
-| `src/domain` | Sensor, Anomaly Detection, Crew Dispatch. Zero I/O |
-| `src/application` | ConsoleSession use cases, CSV read model, repository interfaces |
+| `src/domain` | Sensor, Anomaly Detection, Crew Dispatch, repository interfaces. Zero I/O |
+| `src/application` | ConsoleSession use cases, CSV read model |
 | `src/infrastructure` | Simulated catalog ACL, in-memory repositories |
 | `src/lib.rs` | WASM composition root. JSON only |
 | `web/` | Vite TypeScript shell, B3-A theme, charts, print |

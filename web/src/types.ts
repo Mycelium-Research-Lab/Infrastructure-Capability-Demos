@@ -1,3 +1,9 @@
+// Purpose:         Ubiquitous-language types mirrored from the Rust Domain layer.
+// Requirement IDs: REQ-DDD-001, REQ-SNS-001
+// Invariants:      Type names and string unions match docs/ubiquitous-language.md with zero synonym drift.
+// Failure Modes:   A silent rename here fails DDD Reviewer and labels tests.
+// Bounded Context: Presentation
+
 /** Ubiquitous-language types mirrored from the Rust Domain layer. Zero synonym drift. */
 
 export type AssetClass = 'Grid' | 'Water' | 'Bridge';

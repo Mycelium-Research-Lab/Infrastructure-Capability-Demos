@@ -24,22 +24,22 @@ pub struct ScenarioCatalog {
 pub fn list_scenarios() -> Vec<(ScenarioId, &'static str, &'static str)> {
     vec![
         (
-            ScenarioId::parse("nominal-operations").expect("static"),
+            ScenarioId::from_static("nominal-operations"),
             "Nominal Operations",
             "Mostly Healthy Grid, Water, and Bridge sensors with one Stuck Sensor.",
         ),
         (
-            ScenarioId::parse("heat-wave-grid-stress").expect("static"),
+            ScenarioId::from_static("heat-wave-grid-stress"),
             "Heat Wave Grid Stress",
             "Voltage sag, load Rate-of-Change Spike, and frequency Threshold Breach.",
         ),
         (
-            ScenarioId::parse("flood-season-water").expect("static"),
+            ScenarioId::from_static("flood-season-water"),
             "Flood-Season Water Network",
             "Pressure drop, turbidity Threshold Breach, and Missing Heartbeat on a tower.",
         ),
         (
-            ScenarioId::parse("freeze-thaw-bridge").expect("static"),
+            ScenarioId::from_static("freeze-thaw-bridge"),
             "Freeze-Thaw Bridge Watch",
             "Strain spike, stuck temperature Sensor, and vibration Caution.",
         ),

@@ -38,6 +38,11 @@ jobs:
           cargo test
           cargo clippy --all-targets -- -D warnings
           cargo fmt --check
+      - uses: EmbarkStudios/cargo-deny-action@v2
+        with:
+          command: check
+      - name: TREE.md check
+        run: node scripts/generate-tree.mjs --check
       - name: Build WASM core
         run: wasm-pack build --target web --out-dir web/pkg --release
       - name: Install web packages
@@ -55,10 +60,8 @@ jobs:
         run: npm run build
       - name: Verify Pages output
         run: node scripts/check-pages-404.mjs
-      - name: Generate SBOM and TREE
-        run: |
-          node scripts/generate-sbom.mjs
-          node scripts/generate-tree.mjs
+      - name: Generate SBOM
+        run: node scripts/generate-sbom.mjs
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

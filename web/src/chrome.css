@@ -1,3 +1,8 @@
+/* Purpose:         Command bar, skip link, nav, and page chrome for the console.
+   Requirement IDs: REQ-UI-001, REQ-A11Y-001, REQ-SAFE-001
+   Invariants:      Capability demo. and SIMULATED DATA stay visible. Focus rings are Orbital Cyan 2px.
+   Failure Modes:   Chrome is presentational; it never encodes Detection Rules.
+   Bounded Context: Presentation */
 
 .command-bar {
   display: flex;

@@ -1,3 +1,9 @@
+// Purpose:         Console composition: hash routing, scenario load, and view events.
+// Requirement IDs: REQ-UI-001, REQ-A11Y-001, REQ-PAGE-001
+// Invariants:      One view at a time. Theme is the only durable client state.
+// Failure Modes:   WASM load failures show REF-* banners; no stack traces.
+// Bounded Context: Presentation
+
 import { downloadText } from './csv';
 import { announce } from './dom';
 import { bootWasm, ConsoleClient, listScenarios } from './engine';

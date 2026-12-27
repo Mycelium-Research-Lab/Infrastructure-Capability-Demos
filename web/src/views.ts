@@ -1,3 +1,9 @@
+// Purpose:         Markup for Hub, Sensor Health Monitor, Anomaly Detection, Dispatch, and Export.
+// Requirement IDs: REQ-SNS-002, REQ-ANM-002, REQ-DSP-001, REQ-EXP-002
+// Invariants:      Labels use glossary terms. Healthy stays Emerald. Tier 1 is crimson.
+// Failure Modes:   Empty filters and WASM errors render next-action copy, not raw JSON.
+// Bounded Context: Presentation
+
 import { renderSeriesChart, wireChart } from './chart';
 import { esc, formatAge, formatUtc, healthClass, urgencyClass } from './dom';
 import type { ConsoleClient } from './engine';

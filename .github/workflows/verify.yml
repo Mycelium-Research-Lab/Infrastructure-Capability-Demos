@@ -20,5 +20,10 @@ jobs:
           cargo test
           cargo clippy --all-targets -- -D warnings
           cargo fmt --check
+      - uses: EmbarkStudios/cargo-deny-action@v2
+        with:
+          command: check
       - name: DDD Reviewer
         run: node scripts/ddd-reviewer.mjs
+      - name: TREE.md check
+        run: node scripts/generate-tree.mjs --check

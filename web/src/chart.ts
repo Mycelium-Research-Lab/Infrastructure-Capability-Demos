@@ -1,3 +1,9 @@
+// Purpose:         SVG TelemetryReading series with keyboard and hover inspection.
+// Requirement IDs: REQ-ANM-002
+// Invariants:      The crimson marker is the tripped reading. Hover never requires a network call.
+// Failure Modes:   Empty series render an empty-state hint instead of a blank figure.
+// Bounded Context: Anomaly Detection
+
 import { esc, formatUtc } from './dom';
 import type { TelemetryReading } from './types';
 

@@ -10,6 +10,7 @@ const listed = execSync('git ls-files', { encoding: 'utf8' })
   .filter(Boolean)
   .sort();
 
+const check = process.argv.includes('--check');
 const now = new Date().toISOString();
 let sha = 'unknown';
 try {
@@ -57,5 +58,27 @@ for (const file of listed) {
   lines.push(`- ${file}  ${st.size} B  ${count} lines${oversize}`);
 }
 
-writeFileSync('TREE.md', lines.join('\n') + '\n');
+const next = lines.join('\n') + '\n';
+const stripVolatile = (text) =>
+  text
+    .split('\n')
+    .filter(
+      (line) =>
+        !line.startsWith('Generated:') &&
+        !line.startsWith('Commit:') &&
+        !line.startsWith('- TREE.md '),
+    )
+    .join('\n');
+
+if (check) {
+  const existing = readFileSync('TREE.md', 'utf8');
+  if (stripVolatile(existing) !== stripVolatile(next)) {
+    console.error('TREE.md is stale. Run: node scripts/generate-tree.mjs');
+    process.exit(1);
+  }
+  console.log('TREE.md matches the working tree.');
+  process.exit(0);
+}
+
+writeFileSync('TREE.md', next);
 console.log(`TREE.md wrote ${listed.length} files.`);

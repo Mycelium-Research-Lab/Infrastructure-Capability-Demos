@@ -8,6 +8,7 @@ pub mod anomaly;
 pub mod dispatch;
 pub mod glossary;
 pub mod ids;
+pub mod repositories;
 pub mod sensor;
 
 pub use anomaly::{AnomalyDetected, AnomalyDetector, DetectionRule};

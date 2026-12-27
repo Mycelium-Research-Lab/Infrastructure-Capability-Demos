@@ -1,3 +1,9 @@
+/* Purpose:         Tables, filters, anomaly split, dispatch, export, dialog, and print stylesheet.
+   Requirement IDs: REQ-SNS-002, REQ-DSP-002, REQ-EXP-002, REQ-A11Y-001
+   Invariants:      Print forces Daylight paper colors. Dialogs trap focus.
+   Failure Modes:   Empty and error states occupy reserved space; no layout jump.
+   Bounded Context: Presentation */
+
 .toolbar {
   display: flex;
   flex-wrap: wrap;
