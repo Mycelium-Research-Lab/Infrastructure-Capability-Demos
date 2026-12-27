@@ -1,6 +1,6 @@
 # TREE.md
-Generated: 2026-12-27T06:51:39.093Z
-Commit: 5b2b503
+Generated: 2026-12-27T06:55:23.529Z
+Commit: a358cbd
 Refactor trigger: source files > 500 lines flagged OVERSIZE
 
 Top-level roles:
@@ -17,7 +17,7 @@ Tracked files:
 - .github/workflows/pages.yml  1884 B  74 lines
 - .github/workflows/verify.yml  728 B  31 lines
 - .gitignore  189 B  18 lines
-- Cargo.lock  4313 B  167 lines
+- Cargo.lock  4843 B  189 lines
 - Cargo.toml  561 B  28 lines
 - DECISIONS.md  2212 B  54 lines
 - LICENSE  1162 B  24 lines
@@ -25,7 +25,7 @@ Tracked files:
 - README.md  9879 B  163 lines
 - RTM.md  1753 B  28 lines
 - RUNBOOK.md  1341 B  74 lines
-- TREE.md  4041 B  101 lines
+- TREE.md  4402 B  107 lines
 - demos/README.md  412 B  8 lines
 - deny.toml  516 B  32 lines
 - docs/VPAT-ACR.md  4115 B  63 lines
